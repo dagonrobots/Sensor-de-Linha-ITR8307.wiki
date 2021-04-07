@@ -1,6 +1,6 @@
-**Olá! Somos a Dogon Robots! **
+Olá! Somos a Dogon Robots!
 
-# Essa é a wiki do projeto do SENSOR DE LINHA para aplicações em robótica.
+Essa é a wiki do projeto do SENSOR DE LINHA para aplicações em robótica.
 
 Utilizando o sensor infravermelho ITR8307, desenvolvemos uma placa compacta e bastante funcional para aplicações em robótica.
 
