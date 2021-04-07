@@ -19,7 +19,7 @@ Os componentes necessários para a confecção do circuito são bastante acessí
 
 O esquemático do circuito pode ser visto a seguir:
 
-![image](https://user-images.githubusercontent.com/82119028/113927607-16647a80-97c4-11eb-9571-758ab246d3b2.png)
+![image](https://user-images.githubusercontent.com/82119028/113933675-43685b80-97cb-11eb-897e-f5c5b6f78674.png)
 
 A seguir você pode baixar o PDF em escala para confecção da placa:
 
